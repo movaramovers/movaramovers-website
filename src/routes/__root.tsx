@@ -94,18 +94,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", href: faviconUrl, type: "image/x-icon" },
     ],
-    scripts: [
-      {
-        src: "https://www.googletagmanager.com/gtag/js?id=AW-18392805914",
-        async: true,
-      },
-      {
-        children: `window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'AW-18392805914');`,
-      },
-    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -118,6 +106,21 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        {/* Google tag (gtag.js). onLoad keeps the loader next to the config script. */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18392805914"
+          onLoad={() => {}}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18392805914');`,
+          }}
+        />
       </head>
       <body>
         {children}
