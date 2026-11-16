@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
           slogan: "We Move, You Relax!",
           url: "https://movaramovers.com",
           email: "info@movaramovers.com",
-          telephone: "+971559057949",
+          telephone: "+971542775584",
           address: { "@type": "PostalAddress", addressLocality: "Sharjah", addressCountry: "AE" },
           areaServed: [
             "Dubai",

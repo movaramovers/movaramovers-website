@@ -15,9 +15,9 @@ import {
 } from "lucide-react";
 
 export const CONTACT = {
-  abbas: { name: "Abbas", role: "Sales Manager", display: "+971 055 905 7949", tel: "+971559057949", wa: "971559057949" },
+  abbas: { name: "Abbas", role: "Sales Manager", display: "+971 054 277 5584", tel: "+971542775584", wa: "971542775584" },
   yaseen: { name: "Yaseen", role: "Sales Manager", display: "+971 052 537 1781", tel: "+971525371781", wa: "971525371781" },
-  movara: { name: "Movara Movers", role: "WhatsApp", display: "+971 054 277 5584", tel: "+9710542775584", wa: "9710542775584" },
+  movara: { name: "Movara Movers", role: "WhatsApp", display: "+971 054 277 5584", tel: "+971542775584", wa: "971542775584" },
   email: "contact@movaramovers.com",
   website: "www.movaramovers.com",
   location: "Al Majaz 2, Sharjah, UAE",

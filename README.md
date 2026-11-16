@@ -21,7 +21,7 @@ Build a professional, modern moving-company website for **Movara Movers**, a UAE
 - **Base location:** Sharjah, UAE
 
 ## Contact Info (use exactly as given)
-- **Sales Manager – Abbas:** +971 055 905 7949 (Call/WhatsApp)
+- **Sales Manager – Abbas:** +971 054 277 5584 (Call/WhatsApp)
 - **Sales Manager – Yaseen:** +971 052 537 1781 (Call/WhatsApp)
 - **Email:** info@movaramovers.com
 - **Website:** www.movaramovers.com
