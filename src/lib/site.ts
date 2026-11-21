@@ -20,7 +20,7 @@ export const CONTACT = {
   movara: { name: "Movara Movers", role: "WhatsApp", display: "+971 054 277 5584", tel: "+971542775584", wa: "971542775584" },
   email: "contact@movaramovers.com",
   website: "www.movaramovers.com",
-  location: "Al Majaz 2, Sharjah, UAE",
+  location: "Dubai, UAE",
 } as const;
 
 export const WHATSAPP_GREETING = "Hello, I would like to get a moving quote.";

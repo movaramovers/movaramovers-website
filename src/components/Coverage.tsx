@@ -15,7 +15,7 @@ export function Coverage() {
             All Over UAE
           </h2>
           <p className="mt-4 max-w-lg text-muted-foreground">
-            Based in Sharjah and moving customers across every emirate — city to city, or building to building.
+            Based in Dubai and moving customers across every emirate — city to city, or building to building.
           </p>
           <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
             {EMIRATES.map((e) => (
@@ -33,8 +33,8 @@ export function Coverage() {
         <Reveal delay={120}>
           <div className="overflow-hidden rounded-3xl border border-border shadow-lift">
             <iframe
-              title="Movara Movers service area map centered on Sharjah, UAE"
-              src="https://maps.google.com/maps?q=Sharjah%2C%20United%20Arab%20Emirates&z=10&output=embed"
+              title="Movara Movers service area map centered on Dubai, UAE"
+              src="https://maps.google.com/maps?q=Dubai%2C%20United%20Arab%20Emirates&z=10&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               className="h-[24rem] w-full border-0"

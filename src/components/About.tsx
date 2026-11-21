@@ -30,7 +30,7 @@ export function About() {
           </h2>
           <div className="mt-5 space-y-4 text-base leading-relaxed text-muted-foreground">
             <p>
-              Movara Movers is a trusted moving and relocation company based in Sharjah, serving families
+              Movara Movers is a trusted moving and relocation company based in Dubai, serving families
               and businesses all over the UAE. From a single room to a full villa or office floor, we plan
               every move around your schedule and handle your belongings like they are our own.
             </p>

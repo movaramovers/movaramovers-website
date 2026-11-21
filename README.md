@@ -3,7 +3,7 @@
 # Movara Movers — Website Build Prompt (Next.js)
 
 ## Project Overview
-Build a professional, modern moving-company website for **Movara Movers**, a UAE-based moving and relocation company operating out of Sharjah. The site should feel premium, trustworthy, and conversion-focused — similar in structure and polish to https://idealmoversme.com/, but with a cleaner, more modern design (Ideal Movers is an old WordPress/Elementor site — we want something faster, more minimal, and mobile-first).
+Build a professional, modern moving-company website for **Movara Movers**, a UAE-based moving and relocation company operating out of Dubai. The site should feel premium, trustworthy, and conversion-focused — similar in structure and polish to https://idealmoversme.com/, but with a cleaner, more modern design (Ideal Movers is an old WordPress/Elementor site — we want something faster, more minimal, and mobile-first).
 
 **Stack:** Next.js 14+ (App Router), TypeScript, Tailwind CSS, Framer Motion for subtle animations. Must be static-export compatible for Netlify free hosting (no server-side API routes unless using a form service like Formspree/Web3Forms for the contact form).
 
@@ -18,14 +18,14 @@ Build a professional, modern moving-company website for **Movara Movers**, a UAE
 - **Brand colors:** Navy blue (#0B1E3D approx) + Gold/Amber (#F5A623 approx) as primary palette — matches the logo and flyer. Use white/light-gray backgrounds for contrast sections.
 - **Logo concept:** House roofline icon + "MOVARA" wordmark with the "A" in gold, "MOVERS" in navy below it. (Client will supply final logo files — use a placeholder text logo styled this way until then.)
 - **Coverage area:** All over UAE — Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain
-- **Base location:** Sharjah, UAE
+- **Base location:** Dubai, UAE
 
 ## Contact Info (use exactly as given)
 - **Sales Manager – Abbas:** +971 054 277 5584 (Call/WhatsApp)
 - **Sales Manager – Yaseen:** +971 052 537 1781 (Call/WhatsApp)
 - **Email:** info@movaramovers.com
 - **Website:** www.movaramovers.com
-- **Location:** Sharjah, UAE
+- **Location:** Dubai, UAE
 
 ## Services to Feature
 1. Home Shifting
@@ -83,7 +83,7 @@ Build a professional, modern moving-company website for **Movara Movers**, a UAE
 ### 6. Coverage Area Section
 - "All Over UAE" heading with UAE flag icon
 - List/map graphic showing: Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain
-- Embed a Google Map centered on Sharjah
+- Embed a Google Map centered on Dubai
 
 ### 7. How It Works / Process Section (optional but recommended, not on reference site — adds professionalism)
 - 4 simple steps: Request a Quote → Free Site Survey → Packing & Moving Day → Safe Delivery & Setup
@@ -100,7 +100,7 @@ Build a professional, modern moving-company website for **Movara Movers**, a UAE
 - Logo + tagline
 - Quick Links (Home, About, Services, Contact)
 - Services list (linked to anchors)
-- Contact block: both phone numbers (click-to-call), email, Sharjah location
+- Contact block: both phone numbers (click-to-call), email, Dubai location
 - Social icons (placeholder links — Facebook, Instagram, LinkedIn)
 - Small embedded Google Map
 - Copyright line: "© 2026 Movara Movers. All rights reserved."

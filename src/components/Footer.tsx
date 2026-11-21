@@ -82,8 +82,8 @@ export function Footer() {
           </ul>
           <div className="mt-5 overflow-hidden rounded-xl border border-navy-foreground/15 mb-20 md:mb-0">
             <iframe
-              title="Movara Movers location — Al Majaz 2, Sharjah, UAE"
-              src="https://maps.google.com/maps?q=Al+Majaz+2%2C+Sharjah%2C+United+Arab+Emirates&z=15&output=embed"
+              title="Movara Movers location — Dubai, UAE"
+              src="https://maps.google.com/maps?q=Dubai%2C%20United%20Arab%20Emirates&z=11&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               className="h-40 w-full border-0"
