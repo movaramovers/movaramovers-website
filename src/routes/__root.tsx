@@ -9,6 +9,12 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
+declare global {
+  interface Window {
+    gtag_report_conversion?: (url?: string) => boolean;
+  }
+}
+
 import appCss from "../styles.css?url";
 import faviconUrl from "../assets/favicon.ico?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -121,6 +127,36 @@ function RootShell({ children }: { children: ReactNode }) {
   gtag('config', 'AW-18392805914');`,
           }}
         />
+        {/* Google tag for AW-18604853084. onLoad keeps the loader next to the inline script. */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=AW-18604853084"
+          onLoad={() => {}}
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());`,
+          }}
+        />
+        {/* Event snippet for Contact conversion */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18604853084/b2wRCNapycUdENyOvqdF',
+      'event_callback': callback
+  });
+  return false;
+}`,
+          }}
+        />
       </head>
       <body>
         {children}
@@ -130,8 +166,40 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function isContactLink(href: string) {
+  return href.startsWith("tel:") || href.startsWith("mailto:") || href.includes("wa.me");
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  useEffect(() => {
+    const onClick = (event: MouseEvent) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+        return;
+      }
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const anchor = target.closest("a");
+      const href = anchor?.getAttribute("href");
+      if (!href || !isContactLink(href) || typeof window.gtag_report_conversion !== "function") return;
+      event.preventDefault();
+      window.gtag_report_conversion(href);
+    };
+
+    const onSubmit = (event: Event) => {
+      const form = event.target;
+      if (!(form instanceof HTMLFormElement) || !form.querySelector("#phone")) return;
+      window.gtag_report_conversion?.();
+    };
+
+    document.addEventListener("click", onClick);
+    document.addEventListener("submit", onSubmit);
+    return () => {
+      document.removeEventListener("click", onClick);
+      document.removeEventListener("submit", onSubmit);
+    };
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>
