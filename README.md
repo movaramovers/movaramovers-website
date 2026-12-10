@@ -22,7 +22,7 @@ Build a professional, modern moving-company website for **Movara Movers**, a UAE
 
 ## Contact Info (use exactly as given)
 - **Sales Manager – Abbas:** +971 054 277 5584 (Call/WhatsApp)
-- **Sales Manager – Yaseen:** +971 055 805 9413 (Call/WhatsApp)
+- **Sales Manager – Yaseen:** +971 056 565 9475 (Call/WhatsApp)
 - **Email:** info@movaramovers.com
 - **Website:** www.movaramovers.com
 - **Location:** Dubai, UAE

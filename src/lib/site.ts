@@ -16,7 +16,7 @@ import {
 
 export const CONTACT = {
   abbas: { name: "Abbas", role: "Sales Manager", display: "+971 054 277 5584", tel: "+971542775584", wa: "971542775584" },
-  yaseen: { name: "Yaseen", role: "Sales Manager", display: "+971 055 805 9413", tel: "+971558059413", wa: "971558059413" },
+  yaseen: { name: "Yaseen", role: "Sales Manager", display: "+971 056 565 9475", tel: "+971565659475", wa: "971565659475" },
   movara: { name: "Movara Movers", role: "WhatsApp", display: "+971 054 277 5584", tel: "+971542775584", wa: "971542775584" },
   email: "contact@movaramovers.com",
   website: "www.movaramovers.com",
