@@ -1,23 +1,13 @@
 import {
-  Boxes,
   Building2,
-  Car,
-  Globe2,
   Home,
-  Hammer,
-  MapPinned,
-  Package,
   PackageOpen,
-  ShieldCheck,
-  Truck,
   Warehouse,
   type LucideIcon,
 } from "lucide-react";
 
 export const CONTACT = {
-  abbas: { name: "Abbas", role: "Sales Manager", display: "+971 054 277 5584", tel: "+971542775584", wa: "971542775584" },
-  yaseen: { name: "Yaseen", role: "Sales Manager", display: "+971 056 565 9475", tel: "+971565659475", wa: "971565659475" },
-  movara: { name: "Movara Movers", role: "WhatsApp", display: "+971 054 277 5584", tel: "+971542775584", wa: "971542775584" },
+  phone: { name: "Movara Movers", role: "Call & WhatsApp", display: "+971 56 565 9475", tel: "+971565659475", wa: "971565659475" },
   email: "contact@movaramovers.com",
   website: "www.movaramovers.com",
   location: "Dubai, UAE",
@@ -31,17 +21,9 @@ export const waLink = (number: string, message: string = WHATSAPP_GREETING) =>
 export type Service = { id: string; title: string; description: string; icon: LucideIcon };
 
 export const SERVICES: Service[] = [
-  { id: "home-shifting", title: "Home Shifting", description: "Villa, apartment and studio moves handled end to end by trained crews.", icon: Home },
+  { id: "home-shifting", title: "Home & Villa Shifting", description: "Villa, apartment and studio moves handled end to end by trained crews.", icon: Home },
   { id: "office-shifting", title: "Office Shifting", description: "Planned office relocations with minimal downtime for your business.", icon: Building2 },
   { id: "packing-unpacking", title: "Packing & Unpacking", description: "Quality materials and careful wrapping for every fragile item.", icon: PackageOpen },
-  { id: "transportation", title: "Transportation", description: "Clean, covered trucks sized right for your load, all over the UAE.", icon: Truck },
-  { id: "dismantle-assemble", title: "Dismantle & Assemble", description: "Beds, wardrobes, curtains and TVs taken apart and refitted properly.", icon: Hammer },
-  { id: "safe-delivery", title: "Safe & Secure Delivery", description: "Your belongings tracked, protected and delivered in the same condition.", icon: ShieldCheck },
-  { id: "international-moving", title: "International Moving", description: "Door-to-door overseas moves with documentation support.", icon: Globe2 },
-  { id: "domestic-moving", title: "Domestic Moving", description: "Emirate-to-emirate moves across every corner of the UAE.", icon: MapPinned },
-  { id: "relocation", title: "Relocation Services", description: "Full relocation support for families and corporate transfers.", icon: Boxes },
-  { id: "vehicle-shipping", title: "Vehicle Shipping", description: "Cars and bikes moved safely with secure loading and transport.", icon: Car },
-  { id: "small-parcel", title: "Small Parcel Service", description: "Single items and small loads delivered quickly and affordably.", icon: Package },
   { id: "storage", title: "Storage Solutions", description: "Short and long-term storage in clean, secure facilities.", icon: Warehouse },
 ];
 

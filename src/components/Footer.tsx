@@ -10,7 +10,7 @@ export function Footer() {
         <div>
           <Logo inverted />
           <p className="mt-4 text-sm text-navy-foreground/75">
-            We Move, You Relax! Professional home, office and international moving services all over the UAE.
+            We Move, You Relax! Professional home, villa and office shifting, packing and storage all over the UAE.
           </p>
           <div className="mt-5 flex gap-3">
             {/* TODO: client to supply real social profile links. */}
@@ -57,18 +57,13 @@ export function Footer() {
           <h3 className="font-display text-sm font-bold uppercase tracking-widest text-gold">Contact</h3>
           <ul className="mt-4 space-y-3 text-sm text-navy-foreground/80">
             <li>
-              <a href={`tel:${CONTACT.abbas.tel}`} className="inline-flex items-center gap-2 hover:text-gold">
-                <Phone className="h-4 w-4 text-gold" aria-hidden="true" /> {CONTACT.abbas.name}: {CONTACT.abbas.display}
+              <a href={`tel:${CONTACT.phone.tel}`} className="inline-flex items-center gap-2 hover:text-gold">
+                <Phone className="h-4 w-4 text-gold" aria-hidden="true" /> {CONTACT.phone.display}
               </a>
             </li>
             <li>
-              <a href={`tel:${CONTACT.yaseen.tel}`} className="inline-flex items-center gap-2 hover:text-gold">
-                <Phone className="h-4 w-4 text-gold" aria-hidden="true" /> {CONTACT.yaseen.name}: {CONTACT.yaseen.display}
-              </a>
-            </li>
-            <li>
-              <a href={waLink(CONTACT.movara.wa)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-gold">
-                <MessageCircle className="h-4 w-4 text-gold" aria-hidden="true" /> {CONTACT.movara.name}: {CONTACT.movara.display}
+              <a href={waLink(CONTACT.phone.wa)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-gold">
+                <MessageCircle className="h-4 w-4 text-gold" aria-hidden="true" /> WhatsApp: {CONTACT.phone.display}
               </a>
             </li>
             <li>

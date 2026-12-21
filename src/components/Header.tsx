@@ -76,15 +76,15 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <a
-            href={`tel:${CONTACT.abbas.tel}`}
+            href={`tel:${CONTACT.phone.tel}`}
             className="hidden items-center gap-2 rounded-full px-3 py-2 text-sm font-semibold text-navy transition-colors hover:bg-secondary md:inline-flex"
           >
             <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-            {CONTACT.abbas.display}
+            {CONTACT.phone.display}
           </a>
           <a
-            href={`tel:${CONTACT.abbas.tel}`}
-            aria-label={`Call Movara Movers on ${CONTACT.abbas.display}`}
+            href={`tel:${CONTACT.phone.tel}`}
+            aria-label={`Call Movara Movers on ${CONTACT.phone.display}`}
             className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-secondary text-navy md:hidden"
           >
             <Phone className="h-4 w-4" aria-hidden="true" />

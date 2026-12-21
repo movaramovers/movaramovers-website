@@ -100,7 +100,7 @@ export function Hero() {
             Get Free Quote
           </a>
           <a
-            href={waLink(CONTACT.movara.wa)}
+            href={waLink(CONTACT.phone.wa)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-2 rounded-full border border-navy-foreground/35 bg-navy-foreground/10 px-7 py-3.5 text-sm font-bold text-navy-foreground backdrop-blur transition-colors hover:bg-navy-foreground/20"

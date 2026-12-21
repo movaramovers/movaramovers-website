@@ -13,7 +13,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const title = "Movara Movers | Professional Movers & Packers in UAE";
 const description =
-  "Movara Movers offers professional home, office, and international moving services all over UAE — Dubai, Sharjah, Abu Dhabi, Ajman, RAK, Fujairah, Umm Al Quwain. Safe, on-time, and reliable relocation.";
+  "Movara Movers offers professional home, villa, and office shifting, packing, and storage all over UAE — Dubai, Sharjah, Abu Dhabi, Ajman, RAK, Fujairah, Umm Al Quwain. Safe, on-time, and reliable relocation.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
           slogan: "We Move, You Relax!",
           url: "https://movaramovers.com",
           email: "info@movaramovers.com",
-          telephone: "+971542775584",
+          telephone: "+971565659475",
           address: { "@type": "PostalAddress", addressLocality: "Dubai", addressCountry: "AE" },
           areaServed: [
             "Dubai",

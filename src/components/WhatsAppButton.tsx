@@ -28,7 +28,7 @@ export function WhatsAppButton() {
 
       {/* WhatsApp */}
       <a
-        href={waLink(CONTACT.abbas.wa)}
+        href={waLink(CONTACT.phone.wa)}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Movara Movers on WhatsApp"

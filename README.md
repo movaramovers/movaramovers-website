@@ -21,25 +21,16 @@ Build a professional, modern moving-company website for **Movara Movers**, a UAE
 - **Base location:** Dubai, UAE
 
 ## Contact Info (use exactly as given)
-- **Sales Manager – Abbas:** +971 054 277 5584 (Call/WhatsApp)
-- **Sales Manager – Yaseen:** +971 056 565 9475 (Call/WhatsApp)
+- **Call & WhatsApp:** +971 56 565 9475
 - **Email:** info@movaramovers.com
 - **Website:** www.movaramovers.com
 - **Location:** Dubai, UAE
 
 ## Services to Feature
-1. Home Shifting
-2. Office Shifting / Office Moving
+1. Home & Villa Shifting
+2. Office Shifting
 3. Packing & Unpacking
-4. Transportation
-5. Dismantle & Assemble
-6. Safe & Secure Delivery
-7. International Moving
-8. Domestic Moving
-9. Relocation Services
-10. Vehicle Shipping
-11. Small Parcel Service
-12. Storage Solutions
+4. Storage Solutions
 
 ## Value Props / Trust Badges
 - Fast & Efficient

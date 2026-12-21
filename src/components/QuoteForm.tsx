@@ -6,7 +6,7 @@ import { Reveal } from "./Reveal";
 const field =
   "w-full rounded-xl border border-border bg-background px-4 py-3 text-sm text-foreground outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-gold focus:ring-2 focus:ring-ring/40";
 
-const managers = [CONTACT.abbas, CONTACT.yaseen, CONTACT.movara];
+const managers = [CONTACT.phone];
 
 function SuccessModal({ onClose }: { onClose: () => void }) {
   return (
@@ -157,7 +157,7 @@ export function QuoteForm() {
           <div className="rounded-3xl bg-gradient-navy p-8 text-navy-foreground shadow-lift">
             <h3 className="font-display text-xl font-bold">Prefer to talk now?</h3>
             <p className="mt-2 text-sm text-navy-foreground/80">
-              Call or WhatsApp our sales managers directly — we answer quickly.
+              Call or WhatsApp us directly — we answer quickly.
             </p>
 
             <div className="mt-6 space-y-5">
