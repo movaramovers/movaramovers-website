@@ -1,6 +1,5 @@
 import { Reveal } from "./Reveal";
-// TODO: client to swap in real team/warehouse photography.
-import aboutImage from "@/assets/about-team.jpg";
+import aboutImage from "@/assets/movers-image-2.jpeg";
 
 export function About() {
   return (
@@ -10,9 +9,9 @@ export function About() {
           <div className="relative">
             <img
               src={aboutImage}
-              alt="Movara Movers crew packing and wrapping household furniture"
-              width={1200}
-              height={900}
+              alt="Movara Movers packing and wrapping furniture in a living room"
+              width={1280}
+              height={747}
               loading="lazy"
               className="w-full rounded-3xl object-cover shadow-lift"
             />

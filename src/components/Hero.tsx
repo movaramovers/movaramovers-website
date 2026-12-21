@@ -1,14 +1,16 @@
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, Clock, MessageCircle, ShieldCheck, ThumbsUp } from "lucide-react";
 import { CONTACT, waLink } from "@/lib/site";
-import movara1 from "@/assets/movara-1.jpg";
-import movara2 from "@/assets/movara-2.jpg";
-import movara3 from "@/assets/movara-3.jpg";
+import moversImage1 from "@/assets/movers-image-1.jpeg";
+import moversImage2 from "@/assets/movers-image-2.jpeg";
+import moversImage3 from "@/assets/movers-image-3.jpeg";
+import moversImage4 from "@/assets/movers-image-4.jpeg";
 
 const sliderImages = [
-  { src: movara1, alt: "Movara Movers professional team with moving truck in the UAE" },
-  { src: movara2, alt: "Movara Movers carefully packing and loading furniture" },
-  { src: movara3, alt: "Movara Movers delivering to a new home in the UAE" },
+  { src: moversImage4, alt: "Movara Movers truck loaded with wrapped furniture and boxes" },
+  { src: moversImage2, alt: "Movara Movers packing and wrapping furniture in a living room" },
+  { src: moversImage3, alt: "Sofas, chairs and mattresses wrapped and ready to move" },
+  { src: moversImage1, alt: "Packed sofas, TV and boxes labeled for a move" },
 ];
 
 const SLIDE_INTERVAL = 5000;
@@ -39,15 +41,15 @@ export function Hero() {
           key={img.src}
           src={img.src}
           alt={img.alt}
-          width={1920}
-          height={1088}
+          width={1280}
+          height={960}
           fetchPriority={idx === 0 ? "high" : "auto"}
           className={`absolute inset-0 -z-10 h-full w-full object-cover transition-opacity duration-1000 ${
             idx === current ? "opacity-100" : "opacity-0"
           }`}
         />
       ))}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/90 to-navy/40" aria-hidden="true" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/80 to-navy/25" aria-hidden="true" />
 
       {/* Left arrow */}
       <button
